@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body, html {
+  height: 100%;
+}
+
+.hero {
+  background-image: url("../images/f.avif"); 
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  position: relative;
+}
+
+.overlay {
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #00e1ff;
+  letter-spacing: 1px;
+}
+
+.search-container {
+  margin: 20px 0;
+}
+
+.search-container input {
+  padding: 12px 15px;
+  width: 300px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.drp{
+    font-size: 16px;     
+    border-radius: 25px;          
+    border: 1px solid #ccc;     
+    background-color: #639c9c;
+}
+
+.search-container button {
+  padding: 12px 25px;
+  background-color: #00bcd4;
+  border: none;
+  border-radius: 25px;
+  color: white;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: 0.3s;
+}
+
+.search-container button:hover {
+  background-color: #0097a7;
+}
+
+.buttons {
+  margin-top: 25px;
+}
+
+.btn {
+  background-color: #00bcd4;
+  color: white;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  margin: 10px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #0097a7;
+}
+
+.login {
+  background-color: #4caf50;
+}
+
+.login:hover {
+  background-color: #388e3c;
+}
+
+.stats {
+  margin-top: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px 25px;
+  border-radius: 10px;
+  width: 400px;
+}
+
+.result {
+  margin-top: 20px;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+  width: 400px;
+}
+.search-container {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  width: 80%;
+  margin: 20px auto;
+  text-align: center;
+}
+
+.form-section {
+  margin-bottom: 20px;
+}
+
+.drp {
+  padding: 8px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin: 5px;
+}
+
+button {
+  background: #0078d7;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #005fa3;
+}

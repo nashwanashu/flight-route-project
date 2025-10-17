@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Airport Route</title>
+    <link rel="stylesheet" href="{% static 'css/add_airport.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h1>Add Airport Route</h1>
+
+        <form method="POST">
+            {% csrf_token %}
+            
+            <!-- Airport Name -->
+            <div class="form-group">
+                <label for="id_name">Airport Name:</label>
+                {{ form.name }}
+            </div>
+
+            <!-- Parent Airport -->
+            <div class="form-group">
+                <label for="id_parent">Parent Airport (optional):</label>
+                {{ form.parent }}
+            </div>
+
+            <!-- Position -->
+            <div class="form-group">
+                <label for="id_position">Position (L/R):</label>
+                {{ form.position }}
+            </div>
+
+            <!-- Duration -->
+            <div class="form-group">
+                <label for="id_duration">Duration (km):</label>
+                {{ form.duration }}
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn">Add Airport</button>
+        </form>
+    </div>
+</body>
+</html>

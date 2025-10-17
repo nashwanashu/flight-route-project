@@ -1,0 +1,52 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airport Route Finder</title>
+    <link rel="stylesheet" href="{% static 'css/mainhome.css' %}">
+</head>
+<body>
+    <div class="hero">
+        <div class="overlay">
+            <header>
+                <h1>✈️ Smart Airport Route Finder</h1>
+            </header>
+
+    <div class="search-container">
+     <form method="POST" action="{% url 'search_node' %}">
+        {% csrf_token %}
+        
+        <select class="drp" name="airport" required>
+            {% for airport in airports %}
+            <option value="{{ airport.name }}">{{ airport.name }}</option>
+            {% endfor %}
+        </select>
+
+        <select class="drp" name="direction" required>
+            <option value="L">Left</option>
+            <option value="R">Right</option>
+        </select>
+
+        <input type="number" name="n" min="1" value="" placeholder="search Here..." required>
+
+        <button type="submit">Search</button>
+    </form>
+</div>
+
+            {% if result %}
+                <div class="result">
+                    <h2>Search Result</h2>
+                    <p>{{ result }}</p>
+                </div>
+            {% endif %}
+
+             <div class="buttons">
+                <a href="{% url 'add_airport' %}" class="btn">Add Airports</a>
+                <a href="{% url 'route_find' %}" class="btn">Route Finder</a>
+             </div>
+        </div>
+    </div>
+</body>
+</html>
